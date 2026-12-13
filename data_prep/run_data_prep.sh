@@ -2,7 +2,7 @@
 set -e
 cd ~/data_prep
 
-bash generate_raw_table.sh en.openfoodfacts.org.products.csv.gz
+bash 01_create_raw_table.sh en.openfoodfacts.org.products.csv.gz
 
 hdfs dfs -mkdir -p /user/$USER/food_label/raw
 hdfs dfs -put -f en.openfoodfacts.org.products.csv.gz /user/$USER/food_label/raw/
