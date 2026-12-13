@@ -1,0 +1,5 @@
+nova_group,total_products,avg_sugar,avg_salt,avg_saturated_fat,avg_additives,products_with_additive_data
+1,30159,6.95,0.17,1.46,0.08,29823
+2,5271,22.69,0.24,16.1,0.03,3588
+3,57021,8.42,1.61,5.41,0.35,57021
+4,184968,18.16,1.19,5.33,3.72,184968

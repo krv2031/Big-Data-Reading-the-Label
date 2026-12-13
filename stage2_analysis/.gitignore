@@ -1,0 +1,4 @@
+logs/
+*.tmp
+*.gz
+__pycache__/
