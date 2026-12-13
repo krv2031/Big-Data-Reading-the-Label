@@ -7,8 +7,7 @@ SELECT
 FROM products_raw_export;
 
 SELECT 'cleanText' AS tbl, COUNT(*) AS n FROM products_clean_text
-UNION ALL SELECT 'cleanOrc', COUNT(*) FROM products_clean_orc
-UNION ALL SELECT 'sample', COUNT(*) FROM products_sample;
+UNION ALL SELECT 'cleanOrc', COUNT(*) FROM products_clean_orc;
 
 SELECT nova_group, COUNT(*) AS n FROM products_clean_orc GROUP BY nova_group ORDER BY nova_group;
 
