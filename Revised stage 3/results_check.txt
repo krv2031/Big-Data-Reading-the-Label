@@ -1,0 +1,3 @@
+text_tez: same results as text_mr
+orc_mr: same results as text_mr
+orc_tez: same results as text_mr
